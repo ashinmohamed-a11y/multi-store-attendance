@@ -2,8 +2,8 @@
 import { createClient } from '@supabase/supabase-js'
 import './style.css'
 
-const SUPABASE_URL = 'YOUR_SUPABASE_PROJECT_URL'
-const SUPABASE_ANON_KEY = 'YOUR_SUPABASE_PUBLISHABLE_KEY'
+const SUPABASE_URL = 'sb_publishable_Bw5RlRZ0TZ46IYd-Pa9ndg_E2xJcDU1'
+const SUPABASE_ANON_KEY = 'sb_publishable_Bw5RlRZ0TZ46IYd-Pa9ndg_E2xJcDU1'
 
 const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY)
 
